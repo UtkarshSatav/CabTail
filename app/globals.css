@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+   overscroll-behavior: none;
+   /* -------------------------------------------------------
+     Core Brand Colors (Primary & Secondary)
+     ------------------------------------------------------- */
+   --color-primary: #384B70;
+   /* Deep Navy Blue */
+   --color-primary-dark: #2C3A59;
+   /* Dark Navy */
+   --color-primary-muted: #506490;
+   /* Muted Steel Blue */
+
+   --color-secondary: #6C8CD5;
+   /* Soft Royal Blue */
+   --color-secondary-light: #D6E2FF;
+   /* Light Periwinkle Blue */
+   --color-secondary-text: #1E2C4F;
+   /* Deep Slate Blue */
+
+   /* -------------------------------------------------------
+     Supporting & Decorative Colors
+     ------------------------------------------------------- */
+   --color-accent: #9BB6FF;
+   /* Sky Accent Blue */
+   --color-accent-soft: #E1E9FF;
+   /* Pale Ice Blue */
+   --color-tertiary-text: #2B3A63;
+   /* Midnight Indigo */
+   --color-border-muted: #3D4C72;
+   /* Dusty Indigo */
+   --color-accent-dim: #7C8BB3;
+   /* Cool Lavender Blue */
+
+   /* -------------------------------------------------------
+     UI Surfaces & Backgrounds
+     ------------------------------------------------------- */
+   --bg-app: #F3F5FA;
+   /* App Background Gray */
+   --bg-surface: #F8F9FC;
+   /* Cloud White */
+   --bg-elevated: #ECEFF6;
+   /* Soft Frost Gray */
+   --bg-white: #FFFFFF;
+   /* Pure White */
+
+   /* -------------------------------------------------------
+     Typography Colors
+     ------------------------------------------------------- */
+   --text-heading: #1F1F1F;
+   /* Near Black */
+   --text-primary: #2C2C2C;
+   /* Charcoal Gray */
+   --text-secondary: #3A3A3A;
+   /* Dark Slate Gray */
+   --text-body: #3B4461;
+   /* Steel Blue Gray */
+   --text-muted: #1F2A44;
+   /* Deep Navy Text */
+   --text-placeholder: #8C8FA1;
+   /* Muted Gray */
+
+   /* -------------------------------------------------------
+     Status & Utility Colors
+     ------------------------------------------------------- */
+   --color-error: #FF5C5C;
+   /* Alert Red */
+   --color-error-bg: #FEECEC;
+   /* Soft Blush Red */
+   --color-error-light: #FFE4E4;
+   /* Light Error Pink */
+
+   /* -------------------------------------------------------
+     Borders, Shadows & Disabled States
+     ------------------------------------------------------- */
+   --border-default: #E0E3EB;
+   /* Soft Border Gray */
+   --shadow-default: #CBD3E0;
+   /* Soft Shadow Gray */
+   --disabled: #B0B6C0;
+   /* Disabled Gray */
+}
